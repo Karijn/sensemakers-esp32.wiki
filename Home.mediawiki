@@ -1,3 +1,2 @@
 Welcome to the sensemakers-esp32 wiki!
 
-![base plate](https://github.com/Karijn/sensemakers-esp32/images/ttgo-baseplate.png)
